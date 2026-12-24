@@ -14,7 +14,8 @@
         "DrearySkies.jres",
         "FreezingWinds.jres",
         "ScorchedSands.jres",
-        "TorchedMountains.jres"
+        "TorchedMountains.jres",
+        "Attak.jres"
     ],
     "testFiles": [
         "test.ts"
