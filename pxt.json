@@ -12,7 +12,9 @@
         "assets.json",
         "GrassyHills.jres",
         "DrearySkies.jres",
-        "FreezingWinds.jres"
+        "FreezingWinds.jres",
+        "ScorchedSands.jres",
+        "TorchedMountains.jres"
     ],
     "testFiles": [
         "test.ts"
