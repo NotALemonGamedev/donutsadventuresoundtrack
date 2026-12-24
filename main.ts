@@ -13,11 +13,3 @@ namespace Audio {
 
 //%shim=AudioContextManager::playBufferAsync
 function PlaySong(a:Buffer){}
-
-/*control.runInParallel(function() {
-    while (true) {
-        PlaySong(Audio.TorchedMountains.slice(8))
-        pause(64000)
-    }
-})
-/**/
